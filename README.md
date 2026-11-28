@@ -25,7 +25,7 @@ The FPGA implements VHDL logic for UART communication, alert-state control, aler
 | USB-to-TTL Adapter | UART debugging | UART |
 
 ## System Architecture
-![System Block Diagram](docs/Block%20Diagram.png)
+![System Block Diagram](docs/Block_Diagram.png)
 
 ## Project Status
 
