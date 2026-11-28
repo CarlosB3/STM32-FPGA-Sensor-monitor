@@ -4,7 +4,7 @@
 
 A real-time embedded monitoring and alert system integrating an **STM32H753ZI microcontroller** with a **Zybo Z7-20 FPGA** for multi-sensor acquisition, local OLED status displays, UART communication, hardware alert-state management, alert-history retention, and heartbeat fault detection.
 
-![Complete STM32-to-FPGA hardware setup](docs/images/00_Complete_STM32_FPGA_Hardware_Setup.jpg)
+![Complete STM32-to-FPGA hardware setup](docs/Images/00_Complete_STM32_FPGA_Hardware_Setup.jpg)
 
 ## Project Overview
 
@@ -127,55 +127,55 @@ The following photographs and serial terminal captures document selected functio
 
 The assembled system includes the STM32 development board, FPGA board, sensor modules, and four OLED displays.
 
-![Complete hardware setup](docs/images/00_Complete_STM32_FPGA_Hardware_Setup.jpg)
+![Complete hardware setup](docs/Images/00_Complete_STM32_FPGA_Hardware_Setup.jpg)
 
 ### 2. UART Distance Alert and Return to Normal
 
 The STM32 reports distance measurements and sends `D` or `N` commands when the measured distance crosses the configured threshold.
 
-![UART distance return to normal](docs/images/01_UART_Distance_Return_To_Normal.png)
+![UART distance return to normal](docs/Images/01_UART_Distance_Return_To_Normal.png)
 
 ### 3. UART Sensor and Motion Alerts
 
 Serial output demonstrates distance-state transitions and motion event detection.
 
-![UART sensor and motion alerts](docs/images/02_UART_Sensor_And_Motion_Alerts.png)
+![UART sensor and motion alerts](docs/Images/02_UART_Sensor_And_Motion_Alerts.png)
 
 ### 4. Distance Alert Activation
 
 A measured distance below 150 mm activates the distance alert and causes the STM32 to transmit the `D` command.
 
-![UART distance alert triggered](docs/images/03_UART_Distance_Alert_Triggered.png)
+![UART distance alert triggered](docs/Images/03_UART_Distance_Alert_Triggered.png)
 
 ### 5. FPGA Active Distance Alert
 
 The FPGA indicates an active sensor alert through its onboard LED outputs.
 
-![FPGA active distance alert](docs/images/04_FPGA_Active_Distance_Alert.jpg)
+![FPGA active distance alert](docs/Images/04_FPGA_Active_Distance_Alert.jpg)
 
 ### 6. FPGA Alert-History Retention
 
 The FPGA retains an indication that an alert previously occurred, even after the active alert condition clears.
 
-![FPGA alert history retained](docs/images/05_FPGA_Alert_History_Retained.jpg)
+![FPGA alert history retained](docs/Images/05_FPGA_Alert_History_Retained.jpg)
 
 ### 7. Additional FPGA Alert Demonstration
 
 An additional hardware photograph documents FPGA LED behavior during the alert demonstration.
 
-![FPGA active alert alternate](docs/images/06_FPGA_Active_Alert_Alternate.jpg)
+![FPGA active alert alternate](docs/Images/06_FPGA_Active_Alert_Alternate.jpg)
 
 ### 8. Heartbeat Communication Fault
 
 When heartbeat commands are no longer received within the watchdog timeout, the FPGA indicates a communication fault.
 
-![FPGA heartbeat fault](docs/images/07_FPGA_Heartbeat_Fault.jpg)
+![FPGA heartbeat fault](docs/Images/07_FPGA_Heartbeat_Fault.jpg)
 
 ### 9. Heartbeat Recovery
 
 After heartbeat communication resumes, the FPGA restores its valid-communication indication.
 
-![FPGA heartbeat recovery](docs/images/08_FPGA_Heartbeat_Recovery.jpg)
+![FPGA heartbeat recovery](docs/Images/08_FPGA_Heartbeat_Recovery.jpg)
 
 ## Firmware and FPGA Implementation
 
@@ -236,7 +236,7 @@ STM32-FPGA-Sensor-monitor/
 |
 |-- docs/
 |   |-- Block_Diagram.png
-|   `-- images/
+|   `-- Images/
 |       |-- 00_Complete_STM32_FPGA_Hardware_Setup(1).jpg
 |       |-- 01_UART_Distance_Return_To_Normal(1).png
 |       |-- 02_UART_Sensor_And_Motion_Alerts(1).png
